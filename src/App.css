@@ -1,0 +1,160 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #bc8cef, #9e6cd3);
+  margin: 0;
+  padding: 0;
+
+  
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-heading {
+  width: 100%;
+  text-align: center;
+  font-size: 44px;
+  font-weight: bold;
+  color: white;
+
+  background: linear-gradient(to right, #c471f5, #fa71cd);
+
+  padding: 40px 0;   
+
+  margin: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  z-index: 1000;
+  letter-spacing: 2px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.main-container {
+  display: flex;
+  gap: 40px;   
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  background: white;
+  padding: 20px;         
+  width: 300px;        
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 320px;     
+}
+
+.box h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+
+h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Input */
+input {
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+input:focus {
+  border-color: #4facfe;
+}
+
+
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer h2 {
+  font-size: 40px;
+  margin-bottom: 20px;  
+}
+
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Start / Stop / Reset */
+.timer button:nth-child(2) {
+  background: #4caf50;
+  color: white;
+}
+
+.timer button:nth-child(3) {
+  background: #f44336;
+  color: white;
+}
+
+.timer button:nth-child(4) {
+  background: #ff9800;
+  color: white;
+}
+.timer h2 {
+  font-size: 40px;       
+  margin: 10px 0;
+}
+
+
+.sessions {
+  flex-grow: 1;
+}
+
+.sessions ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sessions li {
+  background: #f1f1f1;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+
+.clear-btn {
+  margin-top: 10px;
+  background: #333;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: black;
+}
